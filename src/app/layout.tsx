@@ -11,7 +11,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ismo-yapi-dekorasyon.vercel.app"),
+  metadataBase: new URL("https://ismo-yapi-dekorasyon-indol.vercel.app"),
   title: "İSMO Yapı Dekorasyon | Bursa Tadilat, Saten Boya, Alçı Sıva ve Mantolama",
   description:
     "İSMO Yapı Dekorasyon (İSMO İnşaat — İsmail Acar). Bursa genelinde her türlü tadilat işleri, saten boya, alçı sıva, dış cephe mantolama ısı yalıtım ve gizli LED ışık bandı uygulamaları.",
