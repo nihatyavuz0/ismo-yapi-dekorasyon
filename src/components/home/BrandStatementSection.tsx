@@ -10,9 +10,9 @@ export function BrandStatementSection() {
         {/* Top Row: Large modest editorial statement + right-aligned Keşfet -> (Nef .information) */}
         <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6">
           <h2 className="text-[26px] sm:text-[32px] lg:text-[36px] font-normal leading-[1.48] text-[#1d1d1b] max-w-[780px] tracking-[0.005em]">
-            {COMPANY.foundedYear} yılından bu yana Bursa&apos;da her detayı özenle
-            planlayarak, temiz işçilik ve kalıcı çözümlerle ince düşünülmüş
-            yaşam alanları inşa ediyoruz.
+            {COMPANY.foundedYear} yılından bu yana edindiğimiz tecrübeyle
+            Bursa&apos;da her detayı özenle planlayarak, temiz işçilik ve kalıcı
+            çözümlerle ince düşünülmüş yaşam alanları inşa ediyoruz.
           </h2>
           <div className="shrink-0 lg:pt-2">
             <Link

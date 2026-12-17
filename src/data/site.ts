@@ -3,7 +3,7 @@ export const COMPANY = {
   brandShort: "İSMO",
   legalName: "İSMO İnşaat — İsmail Acar",
   subtitle: "Mimarlık & İnşaat",
-  foundedYear: 2020,
+  foundedYear: 2015,
   city: "Bursa",
   address: "Bursa, Türkiye, 16050",
   phoneDisplay: "0536 546 55 54",

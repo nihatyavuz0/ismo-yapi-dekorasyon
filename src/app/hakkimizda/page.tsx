@@ -7,7 +7,7 @@ import { COMPANY } from "@/data/site";
 export const metadata: Metadata = {
   title: "Biz Kimiz | İSMO Yapı Dekorasyon Bursa",
   description:
-    "2020 yılından bu yana Bursa'da faaliyet gösteren İSMO Yapı Dekorasyon (İSMO İnşaat — İsmail Acar) hakkında kurumsal bilgiler ve çalışma anlayışımız.",
+    "2015 yılından bu yana edindiği saha tecrübesiyle Bursa'da faaliyet gösteren İSMO Yapı Dekorasyon (İSMO İnşaat — İsmail Acar) hakkında kurumsal bilgiler ve çalışma anlayışımız.",
 };
 
 const PRINCIPLES = [
@@ -38,10 +38,11 @@ export default function HakkimizdaPage() {
               {COMPANY.name}
             </h1>
             <p className="mt-6 text-[16px] leading-[1.85] text-[#434342]">
-              {COMPANY.foundedYear} yılından bu yana Bursa&apos;da faaliyet
-              gösteren <strong>{COMPANY.name}</strong> ({COMPANY.legalName}),
-              yaşam ve çalışma alanlarında güvenilir tadilat, iç mekan
-              dekorasyonu ve dış cephe ısı yalıtım çözümleri sunar.
+              {COMPANY.foundedYear} yılından bu yana edindiği saha tecrübesiyle
+              Bursa&apos;da faaliyet gösteren <strong>{COMPANY.name}</strong> (
+              {COMPANY.legalName}), yaşam ve çalışma alanlarında güvenilir
+              tadilat, iç mekan dekorasyonu ve dış cephe ısı yalıtım çözümleri
+              sunar.
             </p>
             <p className="mt-4 text-[16px] leading-[1.85] text-[#55554f]">
               Her türlü tadilat işleri, saten boya, alçı sıva, kemerli alçıpan
@@ -78,7 +79,7 @@ export default function HakkimizdaPage() {
               />
               <div className="pt-4 pb-1 px-2 flex items-center justify-between text-[12px] text-[#c8c8c3]">
                 <span>{COMPANY.legalName}</span>
-                <span>Bursa · Est. {COMPANY.foundedYear}</span>
+                <span>Bursa · {COMPANY.foundedYear}&apos;ten Beri</span>
               </div>
             </div>
           </div>
